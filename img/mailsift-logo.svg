@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="msBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f2428"/>
+      <stop offset="100%" stop-color="#070d14"/>
+    </linearGradient>
+    <linearGradient id="msAcc" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="55%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#msBg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="none" stroke="url(#msAcc)" stroke-opacity="0.45" stroke-width="1.6"/>
+  <!-- Envelope + Sift Funnel + Verified Check -->
+  <rect x="13" y="16" width="38" height="26" rx="5" fill="none" stroke="url(#msAcc)" stroke-width="3.2"/>
+  <path d="M15.5 19.5L32 31.5L48.5 19.5" fill="none" stroke="url(#msAcc)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="46" cy="45" r="10.5" fill="#070d14" stroke="url(#msAcc)" stroke-width="2.6"/>
+  <path d="M41.5 45.2l3 3 6-6.2" fill="none" stroke="#5eead4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
