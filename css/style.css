@@ -328,7 +328,7 @@ body.theme-marketing .nav.scrolled { background: rgba(9, 11, 16, 0.95); }
 .stat span { color: var(--muted); font-size: 0.84rem; line-height: 1.4; display: block; }
 
 /* ---------- Sections ---------- */
-.section { padding: 5.2rem 0; }
+.section { padding: 5.2rem 0; content-visibility: auto; contain-intrinsic-size: 1px 650px; }
 .section--alt { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .section__head { max-width: 680px; margin-bottom: 2.6rem; }
 .section__head.center { text-align: center; margin-inline: auto; }
@@ -487,8 +487,17 @@ body.theme-marketing .nav.scrolled { background: rgba(9, 11, 16, 0.95); }
 }
 .project.hide { display: none; }
 .project:hover { transform: translateY(-4px); border-color: var(--line-strong); }
-.project__img { aspect-ratio: 16 / 10; overflow: hidden; background: var(--bg-2); border-bottom: 1px solid var(--line); }
-.project__img img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.project__img { aspect-ratio: 16 / 10; overflow: hidden; background: var(--bg-2); border-bottom: 1px solid var(--line); position: relative; width: 100%; display: block; }
+.project__img img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.35s ease; }
+.project__img--zoom { cursor: zoom-in; }
+.project__img--zoom:hover img { transform: scale(1.03); }
+.project__zoom-hint {
+  position: absolute; right: 10px; bottom: 10px;
+  font-family: "JetBrains Mono", monospace; font-size: 0.68rem; font-weight: 600;
+  padding: 0.25rem 0.55rem; border-radius: 6px;
+  background: rgba(7, 11, 20, 0.84); color: #fff; border: 1px solid rgba(255, 255, 255, 0.18);
+  pointer-events: none; opacity: 0.9;
+}
 .project__body { padding: 1.25rem; display: flex; flex-direction: column; flex: 1; }
 .tag { font-family: "JetBrains Mono", monospace; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
 .project h4 { font-size: 1.06rem; margin: 0.4rem 0; }
@@ -586,13 +595,15 @@ body.theme-marketing .nav.scrolled { background: rgba(9, 11, 16, 0.95); }
 /* ---------- Lightbox ---------- */
 .lightbox {
   position: fixed; inset: 0; z-index: 100;
-  background: rgba(5, 8, 15, 0.94); backdrop-filter: blur(8px);
+  background: rgba(5, 8, 15, 0.95); backdrop-filter: blur(8px);
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 0.85rem; padding: 1.5rem; opacity: 0; visibility: hidden; transition: 0.2s;
+  gap: 0.75rem; padding: 1.5rem; opacity: 0; visibility: hidden; transition: 0.2s;
+  overflow: auto;
 }
 .lightbox.open { opacity: 1; visibility: visible; }
-.lightbox img { max-height: 82vh; max-width: 94vw; border-radius: 10px; }
-.lightbox__caption { color: var(--muted); font-size: 0.88rem; text-align: center; }
+.lightbox img { max-height: 82vh; max-width: 94vw; border-radius: 10px; cursor: zoom-in; transition: transform 0.2s ease; }
+.lightbox img.zoomed { max-height: none; max-width: none; width: min(1600px, 180vw); cursor: zoom-out; }
+.lightbox__caption { color: var(--text-2); font-size: 0.88rem; text-align: center; }
 .lightbox__close {
   position: absolute; top: 1rem; right: 1rem; width: 44px; height: 44px;
   border-radius: 10px; background: rgba(255, 255, 255, 0.1); font-size: 1.2rem;

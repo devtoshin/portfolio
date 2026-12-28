@@ -59,6 +59,7 @@
   </script>
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
   <link rel="alternate icon" type="image/png" href="img/favicon.png" />
+  <link rel="preload" as="image" href="img/marine-portrait.webp" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -127,7 +128,7 @@
         </div>
 
         <div class="hero-center">
-          <img src="img/marine-portrait.webp" alt="Md Toshin Islam Sagor in Merchant Navy uniform" class="hero-center__cutout" data-cms-src="portrait" />
+          <img src="img/marine-portrait.webp" alt="Md Toshin Islam Sagor in Merchant Navy uniform" class="hero-center__cutout" data-cms-src="portrait" fetchpriority="high" decoding="async" />
         </div>
 
         <div class="hero-right" id="marineMetrics">
@@ -156,9 +157,7 @@
 
   <!-- ============ BACKGROUND VIDEO SECTION: SEA SERVICE ============ -->
   <section class="video-bg-section" id="sea-service">
-    <video class="video-bg-section__media" autoplay muted loop playsinline preload="metadata" poster="img/posters/bmar-tvc.jpg">
-      <source src="video/bmar-tvc.mp4" type="video/mp4" />
-    </video>
+    <video class="video-bg-section__media" autoplay muted loop playsinline preload="none" poster="img/posters/bmar-tvc.jpg" data-lazy-video="video/bmar-tvc.mp4"></video>
     <div class="video-bg-section__scrim"></div>
 
     <div class="container">
@@ -364,9 +363,7 @@
 
   <!-- ============ CONTACT & MARCHING FOOTER ============ -->
   <div class="footer-march-wrap">
-    <video class="footer-march-wrap__video" autoplay muted loop playsinline preload="metadata" poster="img/posters/footer-march.jpg">
-      <source src="video/footer-march.mp4" type="video/mp4" />
-    </video>
+    <video class="footer-march-wrap__video" autoplay muted loop playsinline preload="none" poster="img/posters/footer-march.jpg" data-lazy-video="video/footer-march.mp4"></video>
     <div class="footer-march-wrap__scrim"></div>
 
     <section class="section" id="contact">

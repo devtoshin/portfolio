@@ -5,16 +5,73 @@
       "tag": "Meta Ads · ROAS Scaling",
       "category": ["ads"],
       "description": "Scaled e-commerce Meta Ads campaigns vertically and horizontally while keeping cost per result (CPR) low and ROAS consistently high.",
-      "image": "./img/p-meta-ads.webp",
+      "image": "./img/p-prothoma.webp",
       "live_link": "",
       "github_link": "",
       "link_label": "",
       "case_study": {
-        "metrics": "Low CPR · High ROAS · Vertical & Horizontal Scaling",
+        "metrics": "73 Campaigns · $0.43–$2.24 Per Purchase · High ROAS",
         "challenge": "Needed predictable sales growth from Meta Ads without letting Cost Per Result spike as daily budgets increased.",
         "strategy": "Structured systematic creative & audience testing, cut underperforming ad sets early, and scaled winning campaigns both vertically (budget increases) and horizontally (new lookalike/interest audiences & fresh creative angles).",
         "result": "Delivered sustained sales volume with controlled CPR and high return on ad spend across July 2025 – April 2026."
       }
+    },
+    {
+      "title": "Verified Injury & Accident Lawyer Leads",
+      "tag": "Lead Generation",
+      "category": ["seo"],
+      "description": "Curated, verified US attorney lead database across high-crash states.",
+      "image": "./img/p-leadgen.webp",
+      "live_link": "./files/Verified-Law-Attorney-Leads.pdf",
+      "github_link": "",
+      "link_label": "Open PDF sample ↗"
+    },
+    {
+      "title": "Keyword Golden Ratio Hunting",
+      "tag": "SEO · KGR · Semrush",
+      "category": ["seo"],
+      "description": "Low-competition, high-intent keyword research compiled with Semrush.",
+      "image": "./img/p-keyword.webp",
+      "live_link": "./files/Golden-Ratio-Keywords.pdf",
+      "github_link": "",
+      "link_label": "Open PDF sample ↗"
+    },
+    {
+      "title": "Custom WordPress News Portal & Admin System — Captain's TV",
+      "tag": "WordPress · Custom Theme · News Portal",
+      "category": ["web", "seo"],
+      "description": "Designed and developed a custom WordPress news portal and custom theme for Captain's TV, built for high-volume Bengali editorial publishing, fast navigation, and strong search visibility.",
+      "image": "./img/posters/captains-tv-demo.jpg",
+      "video_url": "./video/captains-tv-demo.mp4",
+      "live_link": "https://captainstvbd.com",
+      "github_link": "",
+      "link_label": "Visit live site ↗",
+      "case_study": {
+        "metrics": "Web Development · Website Optimization · News Website · Responsive Design",
+        "challenge": "Captain's TV needed a custom Bengali TV news portal and editorial admin system capable of handling high-volume daily publishing with fast navigation on mobile and desktop.",
+        "strategy": "Designed and built a custom WordPress theme and admin workflow from layout to live launch, optimized site speed and responsive design, and implemented on-page & technical SEO.",
+        "result": "Delivered a fast, responsive production news portal (captainstvbd.com) engineered for high-volume Bengali editorial publishing and strong search visibility."
+      }
+    },
+    {
+      "title": "Landing Page + Lead Magnet",
+      "tag": "Email · Automation",
+      "category": ["web"],
+      "description": "Automated lead-capture funnel delivering a lead magnet and email follow-up sequence.",
+      "image": "./img/p-automation.webp",
+      "live_link": "",
+      "github_link": "",
+      "link_label": ""
+    },
+    {
+      "title": "Marine Insight By Toshin",
+      "tag": "Web · Content · SEO",
+      "category": ["web", "seo"],
+      "description": "My own maritime content platform — combining my marine engineering career with digital publishing.",
+      "image": "./img/p-blog.webp",
+      "live_link": "https://toshin-maritime.pro",
+      "github_link": "",
+      "link_label": "Visit live site ↗"
     },
     {
       "title": "Captains Car Ltd",
@@ -47,63 +104,6 @@
         "strategy": "Built urgency-driven seasonal ad creatives, tightened audience targeting for high-intent buyers, and monitored daily messaging & order conversions closely.",
         "result": "Achieved a 2.4x return on ad spend within the first week of launch."
       }
-    },
-    {
-      "title": "Custom WordPress News Portal & Admin System — Captain's TV",
-      "tag": "WordPress · Custom Theme · News Portal",
-      "category": ["web", "seo"],
-      "description": "Designed and developed a custom WordPress news portal and custom theme for Captain's TV, built for high-volume Bengali editorial publishing, fast navigation, and strong search visibility.",
-      "image": "./img/posters/captains-tv-demo.jpg",
-      "video_url": "./video/captains-tv-demo.mp4",
-      "live_link": "https://captainstvbd.com",
-      "github_link": "",
-      "link_label": "Visit live site ↗",
-      "case_study": {
-        "metrics": "Web Development · Website Optimization · News Website · Responsive Design",
-        "challenge": "Captain's TV needed a custom Bengali TV news portal and editorial admin system capable of handling high-volume daily publishing with fast navigation on mobile and desktop.",
-        "strategy": "Designed and built a custom WordPress theme and admin workflow from layout to live launch, optimized site speed and responsive design, and implemented on-page & technical SEO.",
-        "result": "Delivered a fast, responsive production news portal (captainstvbd.com) engineered for high-volume Bengali editorial publishing and strong search visibility."
-      }
-    },
-    {
-      "title": "Verified Injury & Accident Lawyer Leads",
-      "tag": "Lead Generation",
-      "category": ["seo"],
-      "description": "Curated, verified US attorney lead database across high-crash states.",
-      "image": "./img/p-leadgen.webp",
-      "live_link": "./files/Verified-Law-Attorney-Leads.pdf",
-      "github_link": "",
-      "link_label": "Open PDF sample ↗"
-    },
-    {
-      "title": "Keyword Golden Ratio Hunting",
-      "tag": "SEO · KGR · Semrush",
-      "category": ["seo"],
-      "description": "Low-competition, high-intent keyword research compiled with Semrush.",
-      "image": "./img/p-keyword.webp",
-      "live_link": "./files/Golden-Ratio-Keywords.pdf",
-      "github_link": "",
-      "link_label": "Open PDF sample ↗"
-    },
-    {
-      "title": "Marine Insight By Toshin",
-      "tag": "Web · Content · SEO",
-      "category": ["web", "seo"],
-      "description": "My own maritime content platform — combining my marine engineering career with digital publishing.",
-      "image": "./img/p-blog.webp",
-      "live_link": "https://toshin-maritime.pro",
-      "github_link": "",
-      "link_label": "Visit live site ↗"
-    },
-    {
-      "title": "Landing Page + Lead Magnet",
-      "tag": "Email · Automation",
-      "category": ["web"],
-      "description": "Automated lead-capture funnel delivering a lead magnet and email follow-up sequence.",
-      "image": "./img/p-automation.webp",
-      "live_link": "",
-      "github_link": "",
-      "link_label": ""
     }
   ]
 }

@@ -147,24 +147,30 @@
   };
   bindVideos();
 
-  // Lightbox (event delegation so dynamically added certificates/gallery photos work automatically)
+  // Lightbox (event delegation + click-to-zoom so spreadsheets/dashboards are easy to read)
   const lb = document.getElementById("lightbox");
   const lbImg = document.getElementById("lbImg");
   const lbCap = document.getElementById("lbCap");
   if (lb && lbImg) {
     const close = () => {
       lb.classList.remove("open");
+      lbImg.classList.remove("zoomed");
       lb.setAttribute("aria-hidden", "true");
     };
     document.addEventListener("click", (e) => {
       const trigger = e.target.closest("[data-full]");
       if (!trigger) return;
+      lbImg.classList.remove("zoomed");
       lbImg.src = trigger.dataset.full;
-      const alt = trigger.querySelector("img")?.alt || "";
+      const alt = trigger.querySelector("img")?.alt || trigger.dataset.caption || "";
       lbImg.alt = alt;
-      if (lbCap) lbCap.textContent = alt;
+      if (lbCap) lbCap.textContent = alt ? `${alt} — Click image to zoom` : "Click image to zoom";
       lb.classList.add("open");
       lb.setAttribute("aria-hidden", "false");
+    });
+    lbImg.addEventListener("click", (e) => {
+      e.stopPropagation();
+      lbImg.classList.toggle("zoomed");
     });
     lb.addEventListener("click", (e) => {
       if (e.target !== lbImg) close();
@@ -172,6 +178,31 @@
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") close();
     });
+  }
+
+  // Speed trick: lazy-load background videos only when scrolled near viewport
+  const lazyVids = document.querySelectorAll("video[data-lazy-video]");
+  if (lazyVids.length) {
+    const vidIO = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          const v = e.target;
+          const src = v.dataset.lazyVideo;
+          if (src && !v.querySelector("source")) {
+            const s = document.createElement("source");
+            s.src = src;
+            s.type = "video/mp4";
+            v.appendChild(s);
+            v.load();
+            v.play().catch(() => {});
+          }
+          vidIO.unobserve(v);
+        });
+      },
+      { rootMargin: "350px 0px" }
+    );
+    lazyVids.forEach((v) => vidIO.observe(v));
   }
 
   // Shared binder for data-cms* attributes
@@ -287,7 +318,7 @@
           const renderCard = (v, showDesc) => `
             <article class="video-card reveal visible">
               <div class="video-wrap">
-                <video controls preload="metadata" poster="${esc(v.thumbnail)}" playsinline>
+                <video controls preload="none" poster="${esc(v.thumbnail)}" playsinline>
                   <source src="${esc(v.video_url)}" type="video/mp4" />
                 </video>
               </div>
@@ -419,8 +450,8 @@
                     </div>`
                   : "";
               const mediaHtml = p.video_url
-                ? `<div class="project__img"><video controls preload="metadata" poster="${esc(p.image)}" playsinline style="width:100%;height:100%;object-fit:cover;background:#03060c;"><source src="${esc(p.video_url)}" type="video/mp4" /></video></div>`
-                : `<div class="project__img"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy" /></div>`;
+                ? `<div class="project__img"><video controls preload="none" poster="${esc(p.image)}" playsinline style="width:100%;height:100%;object-fit:cover;background:#03060c;"><source src="${esc(p.video_url)}" type="video/mp4" /></video></div>`
+                : `<button type="button" class="project__img project__img--zoom" data-full="${esc(p.image)}" data-caption="${esc(p.title)}" aria-label="View ${esc(p.title)} full size"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy" decoding="async" /><span class="project__zoom-hint">Click to view</span></button>`;
               return `
                 <article class="project reveal visible" data-cat="${esc(cats)}">
                   ${mediaHtml}
