@@ -3,7 +3,10 @@
     {
       "title": "Captains Car Ltd",
       "tag": "Web · GMB · SEO",
-      "category": ["web", "seo"],
+      "category": [
+        "web",
+        "seo"
+      ],
       "description": "Automobile company website development, Google Business Profile, social media profiles, and SEO.",
       "image": "./img/p-captainscar.webp",
       "live_link": "https://captainscarltd.com",
@@ -13,7 +16,9 @@
     {
       "title": "Nishorgo Fruits",
       "tag": "Meta Ads · 2.4x ROAS",
-      "category": ["ads"],
+      "category": [
+        "ads"
+      ],
       "description": "Seasonal mango campaign achieving 2.4x return on ad spend within the first week.",
       "image": "./img/p-nishorgo.webp",
       "live_link": "https://sites.google.com/view/nishorgofruits/home",
@@ -23,7 +28,9 @@
     {
       "title": "Verified Injury & Accident Lawyer Leads",
       "tag": "Lead Generation",
-      "category": ["seo"],
+      "category": [
+        "seo"
+      ],
       "description": "Curated, verified US attorney lead database across high-crash states.",
       "image": "./img/p-leadgen.webp",
       "live_link": "./files/Verified-Law-Attorney-Leads.pdf",
@@ -33,7 +40,9 @@
     {
       "title": "Keyword Golden Ratio Hunting",
       "tag": "SEO · KGR · Semrush",
-      "category": ["seo"],
+      "category": [
+        "seo"
+      ],
       "description": "Low-competition, high-intent keyword research compiled with Semrush.",
       "image": "./img/p-keyword.webp",
       "live_link": "./files/Golden-Ratio-Keywords.pdf",
@@ -43,7 +52,10 @@
     {
       "title": "Marine Insight By Toshin",
       "tag": "Web · Content · SEO",
-      "category": ["web", "seo"],
+      "category": [
+        "web",
+        "seo"
+      ],
       "description": "My own maritime content platform — combining my marine engineering career with digital publishing.",
       "image": "./img/p-blog.webp",
       "live_link": "https://toshin-maritime.pro",
@@ -53,9 +65,11 @@
     {
       "title": "Performance Ad Campaign",
       "tag": "Meta Ads",
-      "category": ["ads"],
-      "description": "735 messaging conversations started at $0.35/conversation across 98K+ reach.",
-      "image": "./img/p-meta-ads.webp",
+      "category": [
+        "ads"
+      ],
+      "description": "Managed and optimized a series of Meta (Facebook & Instagram) conversion campaigns for an e-commerce health and wellness product (\"Skinny Coffee\"). The primary goal was to drive consistent website purchases while maintaining an ultra-low Cost Per Acquisition (CPA) on lean daily budgets ($5–$10/day)",
+      "image": "/portfolio/assets/uploads/image_73e722f6.jpg",
       "live_link": "",
       "github_link": "",
       "link_label": ""
@@ -63,7 +77,9 @@
     {
       "title": "Landing Page + Lead Magnet",
       "tag": "Email · Automation",
-      "category": ["web"],
+      "category": [
+        "web"
+      ],
       "description": "Automated lead-capture funnel delivering a lead magnet and email follow-up sequence.",
       "image": "./img/p-automation.webp",
       "live_link": "",
