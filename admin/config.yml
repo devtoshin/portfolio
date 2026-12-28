@@ -1,0 +1,155 @@
+backend:
+  name: github
+  repo: devtoshin/portfolio
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "./assets/uploads"
+
+collections:
+  - name: "site_data"
+    label: "Site Content"
+    files:
+      - name: "profile"
+        label: "Profile & Resume Info"
+        file: "data/profile.json"
+        format: "json"
+        fields:
+          - label: "Full Name"
+            name: "name"
+            widget: "string"
+          - label: "Location"
+            name: "location"
+            widget: "string"
+          - label: "Email"
+            name: "email"
+            widget: "string"
+          - label: "WhatsApp / Primary Phone"
+            name: "whatsapp"
+            widget: "string"
+          - label: "WhatsApp Link"
+            name: "whatsapp_url"
+            widget: "string"
+          - label: "Marine Phone"
+            name: "marine_phone"
+            widget: "string"
+          - label: "Alternate Phone"
+            name: "alt_phone"
+            widget: "string"
+          - label: "LinkedIn URL"
+            name: "linkedin_url"
+            widget: "string"
+          - label: "Facebook URL"
+            name: "facebook_url"
+            widget: "string"
+          - label: "GitHub URL"
+            name: "github_url"
+            widget: "string"
+          - label: "Upwork URL"
+            name: "upwork_url"
+            widget: "string"
+
+          - label: "Marine Engineer Profile (index.html)"
+            name: "marine"
+            widget: "object"
+            fields:
+              - { label: "Role Badge", name: "role_badge", widget: "string" }
+              - { label: "Location Label", name: "location_label", widget: "string" }
+              - { label: "Hero Tagline", name: "tagline", widget: "string" }
+              - { label: "Portrait Image", name: "portrait", widget: "image" }
+              - { label: "CV File Path", name: "cv_url", widget: "string" }
+              - { label: "Sea Service Summary", name: "summary", widget: "text" }
+              - { label: "Languages", name: "languages", widget: "string" }
+              - label: "Hero Metrics"
+                name: "metrics"
+                widget: "list"
+                fields:
+                  - { label: "Value", name: "value", widget: "string" }
+                  - { label: "Label", name: "label", widget: "string" }
+              - label: "Latest Sea Service Record"
+                name: "sea_service"
+                widget: "object"
+                fields:
+                  - { label: "Vessel Name", name: "vessel", widget: "string" }
+                  - { label: "Main Engine", name: "engine", widget: "string" }
+                  - { label: "Status Badge", name: "status", widget: "string" }
+                  - { label: "Rank", name: "rank", widget: "string" }
+                  - { label: "Department", name: "department", widget: "string" }
+                  - { label: "Ship Manager", name: "manager", widget: "string" }
+                  - { label: "Manager Subtitle", name: "manager_sub", widget: "string" }
+                  - { label: "Vessel Type & Flag", name: "type_flag", widget: "string" }
+                  - { label: "GRT", name: "grt", widget: "string" }
+                  - { label: "Duration", name: "duration", widget: "string" }
+                  - { label: "Sign On – Discharge", name: "dates", widget: "string" }
+              - label: "Machinery & Workshop Skills"
+                name: "machinery"
+                widget: "list"
+                field: { label: "Skill", name: "skill", widget: "string" }
+              - label: "Travel & Identity Documents"
+                name: "documents"
+                widget: "list"
+                fields:
+                  - { label: "Document Name", name: "name", widget: "string" }
+                  - { label: "Issuer / Issue Date", name: "meta", widget: "string" }
+                  - { label: "Validity Badge", name: "valid", widget: "string" }
+              - label: "Academic & Maritime Journey"
+                name: "timeline"
+                widget: "list"
+                fields:
+                  - { label: "Period", name: "date", widget: "string" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Digital Marketer Profile (marketing.html)"
+            name: "marketing"
+            widget: "object"
+            fields:
+              - { label: "Status Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "string" }
+              - { label: "Intro Summary", name: "lead", widget: "text" }
+              - { label: "Portrait Image", name: "portrait", widget: "image" }
+              - { label: "CV File Path", name: "cv_url", widget: "string" }
+              - { label: "Tools & AI Workflow", name: "tools", widget: "string" }
+              - label: "Work History"
+                name: "experience"
+                widget: "list"
+                fields:
+                  - { label: "Role Title", name: "role", widget: "string" }
+                  - { label: "Organization", name: "org", widget: "string" }
+                  - { label: "Dates / Domain", name: "period", widget: "string" }
+                  - label: "Highlights"
+                    name: "bullets"
+                    widget: "list"
+                    field: { label: "Bullet", name: "bullet", widget: "string" }
+              - label: "Other Live Platforms"
+                name: "live_platforms"
+                widget: "list"
+                fields:
+                  - { label: "Label", name: "label", widget: "string" }
+                  - { label: "URL", name: "url", widget: "string" }
+
+      - name: "projects"
+        label: "Portfolio Projects"
+        file: "data/projects.json"
+        format: "json"
+        fields:
+          - label: "Projects"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}} ({{fields.tag}})"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Tag (e.g. Web · SEO)", name: "tag", widget: "string" }
+              - label: "Category (for filter buttons)"
+                name: "category"
+                widget: "select"
+                multiple: true
+                options:
+                  - { label: "Web & WordPress", value: "web" }
+                  - { label: "Meta Ads", value: "ads" }
+                  - { label: "SEO & Leads", value: "seo" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Project Image", name: "image", widget: "image" }
+              - { label: "Live Link (URL or PDF path)", name: "live_link", widget: "string", required: false }
+              - { label: "GitHub Link", name: "github_link", widget: "string", required: false }
+              - { label: "Link Label (optional)", name: "link_label", widget: "string", required: false }

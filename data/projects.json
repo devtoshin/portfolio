@@ -1,0 +1,74 @@
+{
+  "items": [
+    {
+      "title": "Captains Car Ltd",
+      "tag": "Web · GMB · SEO",
+      "category": ["web", "seo"],
+      "description": "Automobile company website development, Google Business Profile, social media profiles, and SEO.",
+      "image": "./img/p-captainscar.webp",
+      "live_link": "https://captainscarltd.com",
+      "github_link": "",
+      "link_label": "Visit live site ↗"
+    },
+    {
+      "title": "Nishorgo Fruits",
+      "tag": "Meta Ads · 2.4x ROAS",
+      "category": ["ads"],
+      "description": "Seasonal mango campaign achieving 2.4x return on ad spend within the first week.",
+      "image": "./img/p-nishorgo.webp",
+      "live_link": "https://sites.google.com/view/nishorgofruits/home",
+      "github_link": "",
+      "link_label": "View project ↗"
+    },
+    {
+      "title": "Verified Injury & Accident Lawyer Leads",
+      "tag": "Lead Generation",
+      "category": ["seo"],
+      "description": "Curated, verified US attorney lead database across high-crash states.",
+      "image": "./img/p-leadgen.webp",
+      "live_link": "./files/Verified-Law-Attorney-Leads.pdf",
+      "github_link": "",
+      "link_label": "Open PDF sample ↗"
+    },
+    {
+      "title": "Keyword Golden Ratio Hunting",
+      "tag": "SEO · KGR · Semrush",
+      "category": ["seo"],
+      "description": "Low-competition, high-intent keyword research compiled with Semrush.",
+      "image": "./img/p-keyword.webp",
+      "live_link": "./files/Golden-Ratio-Keywords.pdf",
+      "github_link": "",
+      "link_label": "Open PDF sample ↗"
+    },
+    {
+      "title": "Marine Insight By Toshin",
+      "tag": "Web · Content · SEO",
+      "category": ["web", "seo"],
+      "description": "My own maritime content platform — combining my marine engineering career with digital publishing.",
+      "image": "./img/p-blog.webp",
+      "live_link": "https://toshin-maritime.pro",
+      "github_link": "",
+      "link_label": "Visit live site ↗"
+    },
+    {
+      "title": "Performance Ad Campaign",
+      "tag": "Meta Ads",
+      "category": ["ads"],
+      "description": "735 messaging conversations started at $0.35/conversation across 98K+ reach.",
+      "image": "./img/p-meta-ads.webp",
+      "live_link": "",
+      "github_link": "",
+      "link_label": ""
+    },
+    {
+      "title": "Landing Page + Lead Magnet",
+      "tag": "Email · Automation",
+      "category": ["web"],
+      "description": "Automated lead-capture funnel delivering a lead magnet and email follow-up sequence.",
+      "image": "./img/p-automation.webp",
+      "live_link": "",
+      "github_link": "",
+      "link_label": ""
+    }
+  ]
+}
