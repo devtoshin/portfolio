@@ -408,10 +408,12 @@
               const cats = Array.isArray(p.category) ? p.category.join(" ") : String(p.category || "web");
               const hasLive = Boolean(p.live_link && p.live_link.trim());
               const hasGh = Boolean(p.github_link && p.github_link.trim());
+              const hasCase = Boolean(p.case_study && (p.case_study.challenge || p.case_study.strategy || p.case_study.result));
               const liveLabel = p.link_label && p.link_label.trim() ? p.link_label : "Live Demo ↗";
               const linksHtml =
-                hasLive || hasGh
+                hasLive || hasGh || hasCase
                   ? `<div class="project__links">
+                      ${hasCase ? `<button type="button" class="case-btn" data-case-idx="${items.indexOf(p)}">Case Study →</button>` : ""}
                       ${hasLive ? `<a href="${esc(p.live_link)}" target="_blank" rel="noopener">${esc(liveLabel)}</a>` : ""}
                       ${hasGh ? `<a href="${esc(p.github_link)}" target="_blank" rel="noopener" class="project__gh">GitHub ↗</a>` : ""}
                     </div>`
@@ -429,6 +431,42 @@
             })
             .join("");
           bindProjectFilters();
+
+          // Bind Case Study Modal
+          const modal = document.getElementById("caseModal");
+          if (modal) {
+            const closeModal = () => {
+              modal.classList.remove("open");
+              modal.setAttribute("aria-hidden", "true");
+            };
+            grid.addEventListener("click", (e) => {
+              const btn = e.target.closest("[data-case-idx]");
+              if (!btn) return;
+              const proj = items[Number(btn.dataset.caseIdx)];
+              if (!proj || !proj.case_study) return;
+              document.getElementById("cmTag").textContent = proj.tag || "";
+              document.getElementById("cmTitle").textContent = proj.title || "";
+              const met = document.getElementById("cmMetrics");
+              met.textContent = proj.case_study.metrics || "";
+              met.style.display = proj.case_study.metrics ? "inline-block" : "none";
+              document.getElementById("cmChallenge").textContent = proj.case_study.challenge || "";
+              document.getElementById("cmStrategy").textContent = proj.case_study.strategy || "";
+              document.getElementById("cmResult").textContent = proj.case_study.result || "";
+              const linksBox = document.getElementById("cmLinks");
+              linksBox.innerHTML =
+                (proj.live_link ? `<a href="${esc(proj.live_link)}" target="_blank" rel="noopener" class="btn btn--primary btn--sm">${esc(proj.link_label || "Visit Live Project ↗")}</a>` : "") +
+                `<a href="#contact" class="btn btn--ghost btn--sm" data-close-case>Discuss a Similar Project</a>`;
+              modal.classList.add("open");
+              modal.setAttribute("aria-hidden", "false");
+            });
+            document.getElementById("cmClose")?.addEventListener("click", closeModal);
+            modal.addEventListener("click", (e) => {
+              if (e.target === modal || e.target.closest("[data-close-case]")) closeModal();
+            });
+            document.addEventListener("keydown", (e) => {
+              if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+            });
+          }
         }
       }
 
@@ -452,6 +490,49 @@
       // Static HTML fallback remains visible when opened via file://
     }
   };
+
+  // =========================================================
+  // 3. BUILT-IN INQUIRY FORM (FormSubmit AJAX — Zero Backend)
+  // =========================================================
+  document.querySelectorAll("[data-inquiry-form]").forEach((form) => {
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const status = form.querySelector("[data-form-status]");
+      const btn = form.querySelector('button[type="submit"]');
+      const origText = btn ? btn.textContent : "Send";
+      if (btn) { btn.disabled = true; btn.textContent = "Sending..."; }
+      if (status) { status.className = "form-status"; status.textContent = "Sending your message..."; }
+
+      const fd = new FormData(form);
+      fd.append("_subject", form.dataset.subject || "New Portfolio Inquiry");
+      fd.append("_captcha", "false");
+      fd.append("_template", "table");
+
+      try {
+        const res = await fetch("https://formsubmit.co/ajax/toshinsagor2020@gmail.com", {
+          method: "POST",
+          headers: { Accept: "application/json" },
+          body: fd,
+        });
+        if (res.ok) {
+          form.reset();
+          if (status) {
+            status.className = "form-status ok";
+            status.textContent = "Message sent! I will get back to you shortly.";
+          }
+        } else {
+          throw new Error("Failed");
+        }
+      } catch {
+        if (status) {
+          status.className = "form-status err";
+          status.textContent = "Could not send right now — please email toshinsagor2020@gmail.com directly.";
+        }
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = origText; }
+      }
+    });
+  });
 
   if (document.body.classList.contains("theme-marine")) hydrateMarine();
   if (document.body.classList.contains("theme-marketing")) hydrateMarketing();

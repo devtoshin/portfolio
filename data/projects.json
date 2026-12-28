@@ -1,36 +1,73 @@
 {
   "items": [
     {
+      "title": "Prothoma Bangladesh — Meta Ads Sales Scaling",
+      "tag": "Meta Ads · ROAS Scaling",
+      "category": ["ads"],
+      "description": "Scaled e-commerce Meta Ads campaigns vertically and horizontally while keeping cost per result (CPR) low and ROAS consistently high.",
+      "image": "./img/p-meta-ads.webp",
+      "live_link": "",
+      "github_link": "",
+      "link_label": "",
+      "case_study": {
+        "metrics": "Low CPR · High ROAS · Vertical & Horizontal Scaling",
+        "challenge": "Needed predictable sales growth from Meta Ads without letting Cost Per Result spike as daily budgets increased.",
+        "strategy": "Structured systematic creative & audience testing, cut underperforming ad sets early, and scaled winning campaigns both vertically (budget increases) and horizontally (new lookalike/interest audiences & fresh creative angles).",
+        "result": "Delivered sustained sales volume with controlled CPR and high return on ad spend across July 2025 – April 2026."
+      }
+    },
+    {
       "title": "Captains Car Ltd",
       "tag": "Web · GMB · SEO",
-      "category": [
-        "web",
-        "seo"
-      ],
+      "category": ["web", "seo"],
       "description": "Automobile company website development, Google Business Profile, social media profiles, and SEO.",
       "image": "./img/p-captainscar.webp",
       "live_link": "https://captainscarltd.com",
       "github_link": "",
-      "link_label": "Visit live site ↗"
+      "link_label": "Visit live site ↗",
+      "case_study": {
+        "metrics": "Full Brand Launch · Website + GMB + SEO",
+        "challenge": "Captains Car Limited needed a complete digital presence from scratch to attract car buyers online and build local trust.",
+        "strategy": "Designed and launched a responsive automobile website, set up and optimized their Google Business Profile, aligned social media branding, and implemented on-page SEO.",
+        "result": "Established a cohesive, searchable digital identity praised by the company Chairman for clarity and professionalism."
+      }
     },
     {
       "title": "Nishorgo Fruits",
       "tag": "Meta Ads · 2.4x ROAS",
-      "category": [
-        "ads"
-      ],
+      "category": ["ads"],
       "description": "Seasonal mango campaign achieving 2.4x return on ad spend within the first week.",
       "image": "./img/p-nishorgo.webp",
       "live_link": "https://sites.google.com/view/nishorgofruits/home",
       "github_link": "",
-      "link_label": "View project ↗"
+      "link_label": "View project ↗",
+      "case_study": {
+        "metrics": "2.4x ROAS in 7 Days · Seasonal Conversion",
+        "challenge": "Seasonal mango sales have a short window — every day of wasted ad spend directly cuts into profit.",
+        "strategy": "Built urgency-driven seasonal ad creatives, tightened audience targeting for high-intent buyers, and monitored daily messaging & order conversions closely.",
+        "result": "Achieved a 2.4x return on ad spend within the first week of launch."
+      }
+    },
+    {
+      "title": "Captains TV BD — News Portal",
+      "tag": "WordPress · Technical SEO",
+      "category": ["web", "seo"],
+      "description": "Designed and built the complete WordPress news portal from layout to live launch, plus social media and technical SEO.",
+      "image": "./img/p-blog.webp",
+      "live_link": "https://captainstvbd.com",
+      "github_link": "",
+      "link_label": "Visit live site ↗",
+      "case_study": {
+        "metrics": "End-to-End WordPress Build · Technical SEO",
+        "challenge": "A news portal requires fast publishing workflows, clean mobile readability, and strong technical SEO so breaking articles get indexed quickly.",
+        "strategy": "Architected the full WordPress layout and category structure, configured on-page & technical SEO, and connected social distribution channels.",
+        "result": "Launched a production-ready news portal optimized for search discovery and multi-channel readership."
+      }
     },
     {
       "title": "Verified Injury & Accident Lawyer Leads",
       "tag": "Lead Generation",
-      "category": [
-        "seo"
-      ],
+      "category": ["seo"],
       "description": "Curated, verified US attorney lead database across high-crash states.",
       "image": "./img/p-leadgen.webp",
       "live_link": "./files/Verified-Law-Attorney-Leads.pdf",
@@ -40,9 +77,7 @@
     {
       "title": "Keyword Golden Ratio Hunting",
       "tag": "SEO · KGR · Semrush",
-      "category": [
-        "seo"
-      ],
+      "category": ["seo"],
       "description": "Low-competition, high-intent keyword research compiled with Semrush.",
       "image": "./img/p-keyword.webp",
       "live_link": "./files/Golden-Ratio-Keywords.pdf",
@@ -52,10 +87,7 @@
     {
       "title": "Marine Insight By Toshin",
       "tag": "Web · Content · SEO",
-      "category": [
-        "web",
-        "seo"
-      ],
+      "category": ["web", "seo"],
       "description": "My own maritime content platform — combining my marine engineering career with digital publishing.",
       "image": "./img/p-blog.webp",
       "live_link": "https://toshin-maritime.pro",
@@ -63,23 +95,9 @@
       "link_label": "Visit live site ↗"
     },
     {
-      "title": "Performance Ad Campaign",
-      "tag": "Meta Ads",
-      "category": [
-        "ads"
-      ],
-      "description": "Managed and optimized a series of Meta (Facebook & Instagram) conversion campaigns for an e-commerce health and wellness product (\"Skinny Coffee\"). The primary goal was to drive consistent website purchases while maintaining an ultra-low Cost Per Acquisition (CPA) on lean daily budgets ($5–$10/day)",
-      "image": "/portfolio/assets/uploads/image_73e722f6.jpg",
-      "live_link": "",
-      "github_link": "",
-      "link_label": ""
-    },
-    {
       "title": "Landing Page + Lead Magnet",
       "tag": "Email · Automation",
-      "category": [
-        "web"
-      ],
+      "category": ["web"],
       "description": "Automated lead-capture funnel delivering a lead magnet and email follow-up sequence.",
       "image": "./img/p-automation.webp",
       "live_link": "",

@@ -277,6 +277,16 @@ collections:
               - { label: "Live Link (URL or PDF)", name: "live_link", widget: "string", required: false }
               - { label: "GitHub Link", name: "github_link", widget: "string", required: false }
               - { label: "Link Label (optional)", name: "link_label", widget: "string", required: false }
+              - label: "Case Study (Optional — opens interactive modal)"
+                name: "case_study"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - { label: "Key Metrics Summary", name: "metrics", widget: "string", required: false }
+                  - { label: "The Challenge", name: "challenge", widget: "text", required: false }
+                  - { label: "The Strategy", name: "strategy", widget: "text", required: false }
+                  - { label: "The Result", name: "result", widget: "text", required: false }
 
       - name: "marketing_certs"
         label: "IT & Marketing Certifications"
