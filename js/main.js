@@ -418,9 +418,12 @@
                       ${hasGh ? `<a href="${esc(p.github_link)}" target="_blank" rel="noopener" class="project__gh">GitHub ↗</a>` : ""}
                     </div>`
                   : "";
+              const mediaHtml = p.video_url
+                ? `<div class="project__img"><video controls preload="metadata" poster="${esc(p.image)}" playsinline style="width:100%;height:100%;object-fit:cover;background:#03060c;"><source src="${esc(p.video_url)}" type="video/mp4" /></video></div>`
+                : `<div class="project__img"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy" /></div>`;
               return `
                 <article class="project reveal visible" data-cat="${esc(cats)}">
-                  <div class="project__img"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy" /></div>
+                  ${mediaHtml}
                   <div class="project__body">
                     <span class="tag">${esc(p.tag)}</span>
                     <h4>${esc(p.title)}</h4>
@@ -431,6 +434,7 @@
             })
             .join("");
           bindProjectFilters();
+          bindVideos();
 
           // Bind Case Study Modal
           const modal = document.getElementById("caseModal");

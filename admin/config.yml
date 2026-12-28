@@ -273,7 +273,8 @@ collections:
                   - { label: "Meta Ads", value: "ads" }
                   - { label: "SEO & Leads", value: "seo" }
               - { label: "Description", name: "description", widget: "text" }
-              - { label: "Project Image", name: "image", widget: "image" }
+              - { label: "Project Image / Video Poster", name: "image", widget: "image" }
+              - { label: "Demo Video Path (optional)", name: "video_url", widget: "string", required: false, hint: "Example: ./video/captains-tv-demo.mp4" }
               - { label: "Live Link (URL or PDF)", name: "live_link", widget: "string", required: false }
               - { label: "GitHub Link", name: "github_link", widget: "string", required: false }
               - { label: "Link Label (optional)", name: "link_label", widget: "string", required: false }

@@ -49,19 +49,20 @@
       }
     },
     {
-      "title": "Captains TV BD — News Portal",
-      "tag": "WordPress · Technical SEO",
+      "title": "Custom WordPress News Portal & Admin System — Captain's TV",
+      "tag": "WordPress · Custom Theme · News Portal",
       "category": ["web", "seo"],
-      "description": "Designed and built the complete WordPress news portal from layout to live launch, plus social media and technical SEO.",
-      "image": "./img/p-blog.webp",
+      "description": "Designed and developed a custom WordPress news portal and custom theme for Captain's TV, built for high-volume Bengali editorial publishing, fast navigation, and strong search visibility.",
+      "image": "./img/posters/captains-tv-demo.jpg",
+      "video_url": "./video/captains-tv-demo.mp4",
       "live_link": "https://captainstvbd.com",
       "github_link": "",
       "link_label": "Visit live site ↗",
       "case_study": {
-        "metrics": "End-to-End WordPress Build · Technical SEO",
-        "challenge": "A news portal requires fast publishing workflows, clean mobile readability, and strong technical SEO so breaking articles get indexed quickly.",
-        "strategy": "Architected the full WordPress layout and category structure, configured on-page & technical SEO, and connected social distribution channels.",
-        "result": "Launched a production-ready news portal optimized for search discovery and multi-channel readership."
+        "metrics": "Web Development · Website Optimization · News Website · Responsive Design",
+        "challenge": "Captain's TV needed a custom Bengali TV news portal and editorial admin system capable of handling high-volume daily publishing with fast navigation on mobile and desktop.",
+        "strategy": "Designed and built a custom WordPress theme and admin workflow from layout to live launch, optimized site speed and responsive design, and implemented on-page & technical SEO.",
+        "result": "Delivered a fast, responsive production news portal (captainstvbd.com) engineered for high-volume Bengali editorial publishing and strong search visibility."
       }
     },
     {
