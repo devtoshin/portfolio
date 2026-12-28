@@ -214,7 +214,7 @@
       if (seaEl && ss) {
         seaEl.innerHTML = `
           <div class="sea-record__head">
-            <h3>⚓ ${esc(ss.vessel)} &nbsp;<span class="muted" style="font-size:0.9rem;font-weight:500;">(${esc(ss.engine)})</span></h3>
+            <h3>${esc(ss.vessel)} <span class="muted mono" style="font-size:0.82rem;font-weight:500;">(${esc(ss.engine)})</span></h3>
             <span class="status-pill">${esc(ss.status)}</span>
           </div>
           <div class="sea-record__grid">

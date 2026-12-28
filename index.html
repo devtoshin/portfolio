@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -20,15 +20,16 @@
   <!-- ============ NAV ============ -->
   <header class="nav" id="nav">
     <div class="container nav__inner">
-      <a href="#top" class="logo logo--marine">MERCHANT NAV<span>Y</span></a>
+      <a href="#top" class="logo">Merchant Nav<span>y</span></a>
 
-      <!-- Profile Toggle Switch -->
       <div class="profile-switch" role="tablist" aria-label="Switch portfolio profile">
         <a href="index.html" class="profile-switch__btn is-active" role="tab" aria-selected="true" data-switch-page>
-          ⚓ Marine <span class="hide-xs">Engineer</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg>
+          Marine Engineer
         </a>
         <a href="marketing.html" class="profile-switch__btn" role="tab" aria-selected="false" data-switch-page>
-          📈 Digital <span class="hide-xs">Marketer</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+          Digital Marketer
         </a>
       </div>
 
@@ -38,68 +39,54 @@
         <a href="#videos">Videos</a>
         <a href="#stcw">STCW</a>
         <a href="#gallery">Gallery</a>
-        <a href="#contact" class="btn btn--sm btn--primary">Let's Talk</a>
+        <a href="#contact" class="btn btn--sm btn--primary">Contact</a>
       </nav>
       <button class="nav__toggle" id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </header>
 
-  <!-- ============ CINEMATIC CENTERED MARINE HERO ============ -->
+  <!-- ============ HERO ============ -->
   <section class="marine-hero" id="top">
-    <div class="marine-hero__orb marine-hero__orb--1"></div>
-    <div class="marine-hero__orb marine-hero__orb--2"></div>
-
     <div class="container">
       <div class="marine-hero__stage">
-        <!-- Left Floating Info Pills -->
         <div class="hero-left">
           <div class="info-pill">
-            <span class="info-pill__dot"></span>
+            <span class="info-pill__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
             <div>
-              <strong data-cms="marine.role_badge">Marine Engineer</strong>
+              <small data-cms="marine.role_badge">Marine Engineer</small>
               <span data-cms="marine.location_label">Based in Bangladesh</span>
             </div>
           </div>
           <a href="mailto:toshinsagor2020@gmail.com" class="info-pill" data-cms-mailto="email">
-            <span class="info-pill__dot info-pill__dot--soft"></span>
+            <span class="info-pill__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </span>
             <div>
-              <strong class="soft">Say hello to</strong>
+              <small>Direct Email</small>
               <span data-cms="email">toshinsagor2020@gmail.com</span>
             </div>
           </a>
           <div class="socials">
-            <a href="https://www.linkedin.com/in/toshinislam/" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21H9z"/></svg></a>
-            <a href="https://www.facebook.com/iamtoshinislam" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6c0-.9.6-1 1-1h2.5V1.1L14.1 1C10.4 1 9.6 3.8 9.6 5.6V8H7v4h2.6v11H14V12h3.1l.4-4z"/></svg></a>
-            <a href="https://wa.me/8801791067700" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.1c-.2.7-1.4 1.3-2 1.4-.5 0-1.1.2-3.6-.8-3-1.2-4.9-4.2-5-4.4-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.3.7-.2l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.6z"/></svg></a>
+            <a href="https://www.linkedin.com/in/toshinislam/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21H9z"/></svg></a>
+            <a href="https://www.facebook.com/iamtoshinislam" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6c0-.9.6-1 1-1h2.5V1.1L14.1 1C10.4 1 9.6 3.8 9.6 5.6V8H7v4h2.6v11H14V12h3.1l.4-4z"/></svg></a>
+            <a href="https://wa.me/8801791067700" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.1c-.2.7-1.4 1.3-2 1.4-.5 0-1.1.2-3.6-.8-3-1.2-4.9-4.2-5-4.4-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.3.7-.2l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.6z"/></svg></a>
             <a href="mailto:toshinsagor2020@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7zm16 2.8-8 5-8-5V17h16z"/></svg></a>
           </div>
         </div>
 
-        <!-- Center Uniform Cutout -->
         <div class="hero-center">
           <img src="img/marine-portrait.webp" alt="Md Toshin Islam Sagor in Merchant Navy uniform" class="hero-center__cutout" data-cms-src="marine.portrait" />
-          <span class="hero-center__halo"></span>
-          <span class="hero-center__dot"></span>
         </div>
 
-        <!-- Right Vertical Metrics -->
         <div class="hero-right" id="marineMetrics">
-          <div class="hero-metric">
-            <b>6m 17d</b>
-            <span>Sea Service · MV Zuhayr</span>
-          </div>
-          <div class="hero-metric">
-            <b>30,046</b>
-            <span>Bulk Carrier GRT</span>
-          </div>
-          <div class="hero-metric">
-            <b>3.40</b>
-            <span>Pre-Sea CGPA / 4.00</span>
-          </div>
+          <div class="hero-metric"><b>6m 17d</b><span>Sea Service · MV Zuhayr</span></div>
+          <div class="hero-metric"><b>30,046</b><span>Bulk Carrier GRT</span></div>
+          <div class="hero-metric"><b>3.40</b><span>Pre-Sea CGPA / 4.00</span></div>
         </div>
       </div>
 
-      <!-- Huge Foreground Name & Subtitle -->
       <div class="marine-hero__bottom">
         <h1 class="marine-hero__name" data-cms="name">Md Toshin Islam Sagor</h1>
         <p class="marine-hero__tagline">
@@ -107,32 +94,35 @@
           <a href="#contact" class="marine-hero__talk">Let's Talk</a>
         </p>
         <div class="marine-hero__actions">
-          <a href="files/Toshin-CV-Marine-Engine-Cadet.pdf" target="_blank" class="btn btn--primary" data-cms-href="marine.cv_url">⚓ Download Marine CV</a>
-          <a href="#sea-service" class="btn btn--ghost">View Sea Service ↓</a>
+          <a href="files/Toshin-CV-Marine-Engine-Cadet.pdf" target="_blank" class="btn btn--primary" data-cms-href="marine.cv_url">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Marine CV
+          </a>
+          <a href="#sea-service" class="btn btn--ghost">View Sea Service</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ BACKGROUND VIDEO SECTION: SEA SERVICE & SUMMARY ============ -->
+  <!-- ============ BACKGROUND VIDEO SECTION: SEA SERVICE ============ -->
   <section class="video-bg-section" id="sea-service">
-    <video class="video-bg-section__media" autoplay muted loop playsinline poster="img/posters/bmar-tvc.jpg">
+    <video class="video-bg-section__media" autoplay muted loop playsinline preload="metadata" poster="img/posters/bmar-tvc.jpg">
       <source src="video/bmar-tvc.mp4" type="video/mp4" />
     </video>
     <div class="video-bg-section__scrim"></div>
 
     <div class="container">
       <div class="section__head reveal">
-        <p class="kicker">🚢 Sea Service Record &amp; Summary</p>
-        <h2>Proven Onboard <span class="grad-marine">Experience</span></h2>
-        <p class="muted" style="color: #cbd5f5;" data-cms="marine.summary">
-          Engine Cadet / Oiler with <strong>6 months 17 days of sea service</strong> aboard a 30,046 GRT bulk carrier (<strong>MV Zuhayr</strong>, powered by MAN B&amp;W 6S50MC). Bangladesh Marine Academy-trained, holding STCW and tanker familiarization certificates, and currently pursuing a <strong>BSc in Marine Engineering</strong> at Bangladesh Maritime University. Seeking an additional 12 months of sea service to qualify for the <strong>Class 3 Officer CoC</strong> examination.
+        <span class="kicker">01 / Sea Service Record</span>
+        <h2>Proven Onboard Experience</h2>
+        <p class="muted" style="color: var(--text-2);" data-cms="marine.summary">
+          Engine Cadet / Oiler with 6 months 17 days of sea service aboard a 30,046 GRT bulk carrier (MV Zuhayr, powered by MAN B&amp;W 6S50MC). Bangladesh Marine Academy-trained, holding STCW and tanker familiarization certificates, and currently pursuing a BSc in Marine Engineering at Bangladesh Maritime University. Seeking an additional 12 months of sea service to qualify for the Class 3 Officer CoC examination.
         </p>
       </div>
 
       <div class="sea-record reveal" id="seaRecord">
         <div class="sea-record__head">
-          <h3>⚓ MV ZUHAYR &nbsp;<span class="muted" style="font-size:0.9rem;font-weight:500;">(MAN B&amp;W 6S50MC)</span></h3>
+          <h3>MV ZUHAYR <span class="muted mono" style="font-size:0.82rem;font-weight:500;">(MAN B&amp;W 6S50MC)</span></h3>
           <span class="status-pill">Completed · Discharged 14 Nov 2026</span>
         </div>
         <div class="sea-record__grid">
@@ -145,19 +135,19 @@
     </div>
   </section>
 
-  <!-- ============ ENGINE ROOM READINESS, DOCUMENTS & EDUCATION ============ -->
+  <!-- ============ ENGINE ROOM READINESS & DOCUMENTS ============ -->
   <section class="section section--alt" id="dossier">
     <div class="container">
       <div class="section__head reveal">
-        <p class="kicker">🛠️ Technical Readiness</p>
-        <h2>Machinery, Skills &amp; <span class="grad-marine">Documents</span></h2>
-        <p class="muted">All travel, identity, medical, and vaccination clearances are valid and up to date for immediate joining.</p>
+        <span class="kicker">02 / Technical Readiness</span>
+        <h2>Machinery, Skills &amp; Documents</h2>
+        <p class="muted">All travel, identity, medical, and vaccination clearances are valid and up to date for immediate mobilization.</p>
       </div>
 
       <div class="dossier">
         <div class="card reveal">
           <h3>Machinery, Workshop &amp; Core Strengths</h3>
-          <p class="muted">Hands-on exposure aboard MV Zuhayr and during 2-year pre-sea training at BMAR. Works well under pressure, analytical problem solver, keen on how machinery functions.</p>
+          <p class="muted" style="font-size: 0.92rem;">Hands-on exposure aboard MV Zuhayr and during 2-year pre-sea training at BMAR. Works well under pressure, analytical problem solver, keen on how machinery functions.</p>
           <div class="chips" id="machineryChips">
             <span class="chip">MAN B&amp;W 6S50MC</span>
             <span class="chip">Main Engine (ME)</span>
@@ -169,7 +159,7 @@
             <span class="chip">Lathe &amp; Welding</span>
             <span class="chip">Drilling &amp; Grinding</span>
           </div>
-          <p class="muted" style="margin-top: 1.3rem; font-size: 0.9rem;">
+          <p class="muted" style="margin-top: 1.3rem; font-size: 0.88rem;">
             <strong style="color: var(--text);">Languages:</strong> <span data-cms="marine.languages">English (Fluent) · Bengali (Native) · Hindi (Fluent)</span>
           </p>
         </div>
@@ -177,26 +167,11 @@
         <div class="card reveal">
           <h3>Travel &amp; Identity Documents</h3>
           <div class="doc-list" id="docList">
-            <div class="doc-row">
-              <div><b>Seaman's Book (CDC)</b><small>Dept. of Shipping, Chattogram</small></div>
-              <span class="doc-valid">Valid · Dec 2034</span>
-            </div>
-            <div class="doc-row">
-              <div><b>International Passport</b><small>Issued 27 Apr 2026</small></div>
-              <span class="doc-valid">Valid · Apr 2036</span>
-            </div>
-            <div class="doc-row">
-              <div><b>Seafarer Identity Document (SID)</b><small>Issued 06 Jan 2025</small></div>
-              <span class="doc-valid">Valid · Jan 2035</span>
-            </div>
-            <div class="doc-row">
-              <div><b>Seafarer Medical Certificate</b><small>Issued 23 Apr 2026</small></div>
-              <span class="doc-valid">Valid · Apr 2028</span>
-            </div>
-            <div class="doc-row">
-              <div><b>Yellow Fever Certificate</b><small>Issued 26 Apr 2026</small></div>
-              <span class="doc-valid">Valid · Apr 2036</span>
-            </div>
+            <div class="doc-row"><div><b>Seaman's Book (CDC)</b><small>Dept. of Shipping, Chattogram</small></div><span class="doc-valid">Valid · Dec 2034</span></div>
+            <div class="doc-row"><div><b>International Passport</b><small>Issued 27 Apr 2026</small></div><span class="doc-valid">Valid · Apr 2036</span></div>
+            <div class="doc-row"><div><b>Seafarer Identity Document (SID)</b><small>Issued 06 Jan 2025</small></div><span class="doc-valid">Valid · Jan 2035</span></div>
+            <div class="doc-row"><div><b>Seafarer Medical Certificate</b><small>Issued 23 Apr 2026</small></div><span class="doc-valid">Valid · Apr 2028</span></div>
+            <div class="doc-row"><div><b>Yellow Fever Certificate</b><small>Issued 26 Apr 2026</small></div><span class="doc-valid">Valid · Apr 2036</span></div>
           </div>
         </div>
       </div>
@@ -206,26 +181,10 @@
         <small>Bangladesh Maritime University &amp; BMA Rangpur</small>
       </div>
       <div class="timeline" id="marineTimeline">
-        <div class="tl reveal">
-          <span class="tl__date mono">2022 – Present</span>
-          <h4>BSc in Marine Engineering</h4>
-          <p>4-year undergraduate degree in progress at Bangladesh Maritime University, Bangladesh.</p>
-        </div>
-        <div class="tl reveal">
-          <span class="tl__date mono">2024</span>
-          <h4>Pre-Sea Training (3rd Batch)</h4>
-          <p>Graduated from Bangladesh Marine Academy, Rangpur with <strong>CGPA 3.40 / 4.00</strong> (IMO standard).</p>
-        </div>
-        <div class="tl reveal">
-          <span class="tl__date mono">Apr – Nov 2026</span>
-          <h4>Engine Cadet — MV Zuhayr</h4>
-          <p>Completed 6 months 17 days sea service aboard a 30,046 GRT Bulk Carrier (Brave Royal Ship Management).</p>
-        </div>
-        <div class="tl reveal">
-          <span class="tl__date mono">Next Goal</span>
-          <h4>Class 3 Officer CoC</h4>
-          <p>Seeking 12 additional months of sea service as Engine Cadet / Oiler to qualify for Class 3 CoC exams.</p>
-        </div>
+        <div class="tl reveal"><span class="tl__date mono">2022 – Present</span><h4>BSc in Marine Engineering</h4><p>4-year undergraduate degree in progress at Bangladesh Maritime University, Bangladesh.</p></div>
+        <div class="tl reveal"><span class="tl__date mono">2024</span><h4>Pre-Sea Training (3rd Batch)</h4><p>Graduated from Bangladesh Marine Academy, Rangpur with CGPA 3.40 / 4.00 (IMO standard).</p></div>
+        <div class="tl reveal"><span class="tl__date mono">Apr – Nov 2026</span><h4>Engine Cadet — MV Zuhayr</h4><p>Completed 6 months 17 days sea service aboard a 30,046 GRT Bulk Carrier (Brave Royal Ship Management).</p></div>
+        <div class="tl reveal"><span class="tl__date mono">Next Goal</span><h4>Class 3 Officer CoC</h4><p>Seeking 12 additional months of sea service as Engine Cadet / Oiler to qualify for Class 3 CoC exams.</p></div>
       </div>
     </div>
   </section>
@@ -234,8 +193,8 @@
   <section class="section" id="videos">
     <div class="container">
       <div class="section__head reveal">
-        <p class="kicker">🎬 Featured Videos</p>
-        <h2>In Action &amp; <span class="grad-marine">Introduction</span></h2>
+        <span class="kicker">03 / Featured Videos</span>
+        <h2>Introduction &amp; Academy Highlights</h2>
         <p class="muted">Watch my Engine Cadet pitch and milestones from Bangladesh Marine Academy, Rangpur.</p>
       </div>
 
@@ -286,21 +245,21 @@
   <section class="section section--alt" id="stcw">
     <div class="container">
       <div class="section__head reveal">
-        <p class="kicker">🛡️ Certificates of Proficiency</p>
-        <h2>STCW Trainings &amp; <span class="grad-marine">Credentials</span></h2>
-        <p class="muted">Issued by the Department of Shipping, Bangladesh. Click any certificate below to view full size.</p>
+        <span class="kicker">04 / Certificates of Proficiency</span>
+        <h2>STCW Trainings &amp; Credentials</h2>
+        <p class="muted">Issued by the Department of Shipping, Bangladesh. Select any certificate to view full size.</p>
       </div>
 
       <div class="stcw">
-        <div class="stcw__item reveal"><span>🎓</span><div>Basic Training (2-Yr Pre-Sea Marine Eng.)<small>IMO Model 7.04</small></div></div>
-        <div class="stcw__item reveal"><span>🌊</span><div>Personal Survival Techniques<small>IMO Model 1.19 · Valid Nov 2029</small></div></div>
-        <div class="stcw__item reveal"><span>🔥</span><div>Fire Prevention &amp; Fire Fighting<small>IMO Model 1.20 · Valid Dec 2029</small></div></div>
-        <div class="stcw__item reveal"><span>⛽</span><div>Tanker Fire Fighting<small>Valid Dec 2029</small></div></div>
-        <div class="stcw__item reveal"><span>🛢️</span><div>Oil &amp; Chemical Tanker Cargo Operations<small>IMO Model 1.01 · Valid Dec 2029</small></div></div>
-        <div class="stcw__item reveal"><span>⛑️</span><div>Elementary First Aid<small>IMO Model 1.13 · Valid Nov 2029</small></div></div>
-        <div class="stcw__item reveal"><span>🤝</span><div>Personal Safety &amp; Social Responsibilities<small>IMO Model 1.21 · Valid Dec 2029</small></div></div>
-        <div class="stcw__item reveal"><span>🛡️</span><div>Designated Security Duties<small>IMO Model 3.27 · Valid Nov 2029</small></div></div>
-        <div class="stcw__item reveal"><span>🔒</span><div>Security Awareness Training<small>IMO Model 3.26 · Valid Nov 2029</small></div></div>
+        <div class="stcw__item reveal"><span class="stcw__num">7.04</span><div>Basic Training (2-Yr Pre-Sea Marine Eng.)<small>Dept. of Shipping</small></div></div>
+        <div class="stcw__item reveal"><span class="stcw__num">1.19</span><div>Personal Survival Techniques<small>Valid Nov 2029</small></div></div>
+        <div class="stcw__item reveal"><span class="stcw__num">1.20</span><div>Fire Prevention &amp; Fire Fighting<small>Valid Dec 2029</small></div></div>
+        <div class="stcw__item reveal"><span class="stcw__num">TFF</span><div>Tanker Fire Fighting<small>Valid Dec 2029</small></div></div>
+        <div class="stcw__item reveal"><span class="stcw__num">1.01</span><div>Oil &amp; Chemical Tanker Cargo Operations<small>Valid Dec 2029</small></div></div>
+        <div class="stcw__item reveal"><span class="stcw__num">1.13</span><div>Elementary First Aid<small>Valid Nov 2029</small></div></div>
+        <div class="stcw__item reveal"><span class="stcw__num">1.21</span><div>Personal Safety &amp; Social Responsibilities<small>Valid Dec 2029</small></div></div>
+        <div class="stcw__item reveal"><span class="stcw__num">3.27</span><div>Designated Security Duties<small>Valid Nov 2029</small></div></div>
+        <div class="stcw__item reveal"><span class="stcw__num">3.26</span><div>Security Awareness Training<small>Valid Nov 2029</small></div></div>
       </div>
 
       <div class="cert-grid">
@@ -317,8 +276,8 @@
   <section class="section" id="gallery">
     <div class="container">
       <div class="section__head reveal">
-        <p class="kicker">📸 Academy &amp; Training</p>
-        <h2>Life at the <span class="grad-marine">Academy</span></h2>
+        <span class="kicker">05 / Academy &amp; Training</span>
+        <h2>Life at the Academy</h2>
       </div>
       <div class="gallery">
         <button class="g reveal" data-full="img/g-passing-out.webp"><img src="img/g-passing-out.webp" alt="Passing out day at Cadet Block" loading="lazy" /></button>
@@ -342,11 +301,11 @@
     <div class="container">
       <div class="cross-banner reveal">
         <div>
-          <p class="kicker" style="color: var(--teal); margin-bottom: 0.4rem;">📈 My Passion · Digital Marketing</p>
+          <span class="kicker" style="color: #22c55e;">Second Discipline · Passion</span>
           <h3>Also an NSDA Level-3 Digital Marketer</h3>
-          <p>Beyond my marine engineering career, I run high-ROAS Meta Ads, SEO, and WordPress development for brands like Prothoma Bangladesh, Captains TV BD, and Tech CoPilot BD.</p>
+          <p>Beyond Marine Engineering, I run performance Meta Ads, SEO, and WordPress development for brands like Prothoma Bangladesh, Captains TV BD, and Tech CoPilot BD.</p>
         </div>
-        <a href="marketing.html" class="btn btn--ghost" data-switch-page>Switch to Digital Marketer Profile →</a>
+        <a href="marketing.html" class="btn btn--ghost" data-switch-page>View Digital Marketer Profile →</a>
       </div>
     </div>
   </section>
@@ -355,27 +314,35 @@
   <section class="section section--alt" id="contact">
     <div class="container">
       <div class="contact__box reveal">
-        <p class="kicker center">Contact</p>
-        <h2>Hiring an <span class="grad-marine">Engine Cadet / Oiler?</span></h2>
+        <span class="kicker">Contact</span>
+        <h2>Hiring an Engine Cadet or Oiler?</h2>
         <p class="muted">Based in Savar, Dhaka, Bangladesh. Reach out directly for crewing inquiries, interviews, or references from BMAR instructors.</p>
         <div class="contact__cards">
-          <a class="ccard" href="mailto:toshinsagor2020@gmail.com"><span>✉️</span><b>Email</b><small>toshinsagor2020@gmail.com</small></a>
-          <a class="ccard" href="tel:+8801990014516"><span>📞</span><b>Phone / Mobile</b><small>+880 1990-014516 · +880 1886-735011</small></a>
-          <a class="ccard" href="https://wa.me/8801791067700" target="_blank"><span>💬</span><b>WhatsApp / LinkedIn</b><small>+880 1791-067700 · in/toshinislam</small></a>
+          <a class="ccard" href="mailto:toshinsagor2020@gmail.com">
+            <span class="ccard__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+            <b>Email</b><small>toshinsagor2020@gmail.com</small>
+          </a>
+          <a class="ccard" href="tel:+8801990014516">
+            <span class="ccard__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <b>Phone / Mobile</b><small>+880 1990-014516 · +880 1886-735011</small>
+          </a>
+          <a class="ccard" href="https://wa.me/8801791067700" target="_blank" rel="noopener">
+            <span class="ccard__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+            <b>WhatsApp &amp; LinkedIn</b><small>+880 1791-067700 · in/toshinislam</small>
+          </a>
         </div>
-        <a href="files/Toshin-CV-Marine-Engine-Cadet.pdf" target="_blank" class="btn btn--primary">⚓ Download Engine Cadet CV (PDF)</a>
+        <a href="files/Toshin-CV-Marine-Engine-Cadet.pdf" target="_blank" class="btn btn--primary" data-cms-href="marine.cv_url">Download Engine Cadet CV (PDF)</a>
       </div>
     </div>
   </section>
 
   <footer class="footer">
     <div class="container footer__inner">
-      <a href="#top" class="logo logo--marine">MERCHANT NAV<span>Y</span></a>
-      <p>© <span id="year"></span> Md Toshin Islam Sagor · <a href="https://toshin-maritime.pro" target="_blank">Marine Insight By Toshin</a></p>
+      <a href="#top" class="logo">Merchant Nav<span>y</span></a>
+      <p>© <span id="year"></span> Md Toshin Islam Sagor · <a href="https://toshin-maritime.pro" target="_blank" rel="noopener">Marine Insight By Toshin</a></p>
     </div>
   </footer>
 
-  <!-- Lightbox -->
   <div class="lightbox" id="lightbox" aria-hidden="true">
     <button class="lightbox__close" aria-label="Close">✕</button>
     <img id="lbImg" alt="" />
