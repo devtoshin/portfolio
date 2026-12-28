@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "title": "NSDA Level-3 Digital Marketer", "meta": "Govt. of Bangladesh · Jul 2025", "image": "./img/c-nsda.webp" },
+    { "title": "Python: Basic to Advanced", "meta": "Google · Mar 2022", "image": "./img/c-python.webp" },
+    { "title": "Advanced Web Developer", "meta": "Udemy · Sep 2020", "image": "./img/c-webdev.webp" },
+    { "title": "JS Coder Certification", "meta": "CodeCombat · Jan 2020", "image": "./img/c-js.webp" }
+  ]
+}

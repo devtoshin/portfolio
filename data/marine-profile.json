@@ -1,0 +1,78 @@
+{
+  "name": "Md Toshin Islam Sagor",
+  "role_badge": "Marine Engineer",
+  "location_label": "Based in Bangladesh",
+  "tagline": "Engineering Officer Cadet  |  Bangladesh Marine Academy, Rangpur",
+  "portrait": "./img/marine-portrait.webp",
+  "cv_url": "./files/Toshin-CV-Marine-Engine-Cadet.pdf",
+  "email": "toshinsagor2020@gmail.com",
+  "phone_primary": "+880 1990-014516",
+  "phone_secondary": "+880 1791-067700",
+  "whatsapp_url": "https://wa.me/8801791067700",
+  "linkedin_url": "https://www.linkedin.com/in/toshinislam/",
+  "facebook_url": "https://www.facebook.com/iamtoshinislam",
+  "metrics": [
+    { "value": "6m 17d", "label": "Sea Service · MV Zuhayr" },
+    { "value": "30,046", "label": "Bulk Carrier GRT" },
+    { "value": "3.40", "label": "Pre-Sea CGPA / 4.00" }
+  ],
+  "summary": "Engine Cadet with 6 months 17 days of sea service aboard a 30,046 GRT bulk carrier (MV Zuhayr, powered by MAN B&W 6S50MC). Bangladesh Marine Academy-trained, holding STCW and tanker familiarization certificates, and currently pursuing a BSc in Marine Engineering at Bangladesh Maritime University. Seeking an additional 12 months of sea service to qualify for the Class 3 Officer CoC examination.",
+  "sea_services": [
+    {
+      "vessel": "MV ZUHAYR",
+      "engine": "MAN B&W 6S50MC",
+      "status": "Completed · Discharged 14 Nov 2026",
+      "rank": "Engine Cadet (E/C)",
+      "department": "Engine Department",
+      "manager": "Brave Royal Ship Management",
+      "manager_sub": "(BD) Limited",
+      "type_flag": "Bulk Carrier · BD",
+      "grt": "30,046 GRT",
+      "duration": "6 Months 17 Days",
+      "dates": "29 Apr 2026 – 14 Nov 2026"
+    }
+  ],
+  "machinery": [
+    "MAN B&W 6S50MC",
+    "Main Engine (ME)",
+    "Purifier",
+    "Fresh Water Generator (FWG)",
+    "Turbocharger (TC)",
+    "Boiler",
+    "Oily Water Separator (OWS)",
+    "Lathe & Welding",
+    "Drilling & Grinding"
+  ],
+  "languages": "English (Fluent) · Bengali (Native) · Hindi (Fluent)",
+  "documents": [
+    { "name": "Seaman's Book (CDC)", "meta": "Dept. of Shipping, Chattogram", "valid": "Valid · Dec 2034" },
+    { "name": "International Passport", "meta": "Issued 27 Apr 2026", "valid": "Valid · Apr 2036" },
+    { "name": "Seafarer Identity Document (SID)", "meta": "Issued 06 Jan 2025", "valid": "Valid · Jan 2035" },
+    { "name": "Seafarer Medical Certificate", "meta": "Issued 23 Apr 2026", "valid": "Valid · Apr 2028" },
+    { "name": "Yellow Fever Certificate", "meta": "Issued 26 Apr 2026", "valid": "Valid · Apr 2036" }
+  ],
+  "timeline": [
+    {
+      "date": "2022 – Present",
+      "title": "BSc in Marine Engineering",
+      "description": "4-year undergraduate degree in progress at Bangladesh Maritime University, Bangladesh."
+    },
+    {
+      "date": "2024",
+      "title": "Pre-Sea Training (3rd Batch)",
+      "description": "Graduated from Bangladesh Marine Academy, Rangpur with CGPA 3.40 / 4.00 (IMO standard)."
+    },
+    {
+      "date": "Apr – Nov 2026",
+      "title": "Engine Cadet — MV Zuhayr",
+      "description": "Completed 6 months 17 days sea service aboard a 30,046 GRT Bulk Carrier (Brave Royal Ship Management)."
+    },
+    {
+      "date": "Next Goal",
+      "title": "Class 3 Officer CoC",
+      "description": "Seeking 12 additional months of sea service to qualify for Class 3 Officer CoC examinations."
+    }
+  ],
+  "contact_heading": "Hiring an Engine Cadet or Other Rank?",
+  "contact_subtitle": "Based in Savar, Dhaka, Bangladesh. Reach out directly for crewing inquiries, interviews, or references from BMAR instructors."
+}

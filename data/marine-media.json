@@ -1,0 +1,57 @@
+{
+  "videos": [
+    {
+      "tag": "Personal Pitch",
+      "title": "Meet Md Toshin Islam — Engine Cadet Pitch",
+      "description": "An introduction to my maritime background, discipline, and readiness to serve aboard your vessel.",
+      "thumbnail": "./img/posters/toshin-pitch.jpg",
+      "video_url": "./video/toshin-pitch.mp4"
+    },
+    {
+      "tag": "Milestone",
+      "title": "Passing Out Parade — BMAR",
+      "description": "",
+      "thumbnail": "./img/posters/passing-out-parade.jpg",
+      "video_url": "./video/passing-out-parade.mp4"
+    },
+    {
+      "tag": "Academy Showcase",
+      "title": "Bangladesh Marine Academy, Rangpur",
+      "description": "",
+      "thumbnail": "./img/posters/bmar-tvc.jpg",
+      "video_url": "./video/bmar-tvc.mp4"
+    }
+  ],
+  "stcw": [
+    { "code": "7.04", "title": "Basic Training (2-Yr Pre-Sea Marine Eng.)", "meta": "Dept. of Shipping" },
+    { "code": "1.19", "title": "Personal Survival Techniques", "meta": "Valid Nov 2029" },
+    { "code": "1.20", "title": "Fire Prevention & Fire Fighting", "meta": "Valid Dec 2029" },
+    { "code": "TFF", "title": "Tanker Fire Fighting", "meta": "Valid Dec 2029" },
+    { "code": "1.01", "title": "Oil & Chemical Tanker Cargo Operations", "meta": "Valid Dec 2029" },
+    { "code": "1.13", "title": "Elementary First Aid", "meta": "Valid Nov 2029" },
+    { "code": "1.21", "title": "Personal Safety & Social Responsibilities", "meta": "Valid Dec 2029" },
+    { "code": "3.27", "title": "Designated Security Duties", "meta": "Valid Nov 2029" },
+    { "code": "3.26", "title": "Security Awareness Training", "meta": "Valid Nov 2029" }
+  ],
+  "certificates": [
+    { "title": "Pre-Sea Marine Engineering", "meta": "BMAR · CGPA 3.40/4.00", "image": "./img/mc-presea.webp" },
+    { "title": "6 STCW Basic Courses", "meta": "Dept. of Shipping", "image": "./img/mc-basic-courses.webp" },
+    { "title": "Oil & Chemical Tanker", "meta": "IMO Model 1.01", "image": "./img/mc-tanker.webp" },
+    { "title": "Character Certificate", "meta": "BMAR", "image": "./img/mc-character.webp" },
+    { "title": "BNCC Cadet", "meta": "Ramna Regiment", "image": "./img/mc-bncc.webp" }
+  ],
+  "gallery": [
+    { "caption": "Passing out day at Cadet Block", "image": "./img/g-passing-out.webp" },
+    { "caption": "3rd Batch Graduation Parade 2024", "image": "./img/g-graduation.webp" },
+    { "caption": "Hands-on work on a marine engine", "image": "./img/g-engine-1.webp" },
+    { "caption": "On the bridge with binoculars", "image": "./img/g-bridge-watch.webp" },
+    { "caption": "Engine workshop practice", "image": "./img/g-engine-2.webp" },
+    { "caption": "Speaking at Bangladesh Marine Academy", "image": "./img/g-speech.webp" },
+    { "caption": "At port beside a vessel", "image": "./img/g-port.webp" },
+    { "caption": "Parade inspection", "image": "./img/g-parade.webp" },
+    { "caption": "Day of the Seafarer event", "image": "./img/g-seafarers-day.webp" },
+    { "caption": "Inside the engine room", "image": "./img/g-engine-room.webp" },
+    { "caption": "With fellow cadets at BMAR", "image": "./img/g-cadets.webp" },
+    { "caption": "By the water at sunset", "image": "./img/g-sea.webp" }
+  ]
+}

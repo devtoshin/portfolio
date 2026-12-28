@@ -3,38 +3,56 @@ backend:
   repo: devtoshin/portfolio
   branch: main
 
+site_url: "https://devtoshin.github.io/portfolio/"
+display_url: "https://devtoshin.github.io/portfolio/"
+logo_url: "../img/favicon.svg"
 media_folder: "assets/uploads"
 public_folder: "/portfolio/assets/uploads"
 
 collections:
-  - name: "site_data"
-    label: "Site Content"
+  # =========================================================
+  # 1. MARINE ENGINEERING PORTFOLIO
+  # =========================================================
+  - name: "marine_portfolio"
+    label: "Marine Engineering"
+    icon: "directions_boat"
     files:
-      - name: "profile"
-        label: "Profile & Resume Info"
-        file: "data/profile.json"
+      - name: "marine_profile"
+        label: "Profile, Sea Service & Docs"
+        file: "data/marine-profile.json"
         format: "json"
         fields:
           - label: "Full Name"
             name: "name"
             widget: "string"
-          - label: "Location"
-            name: "location"
+          - label: "Role Label (Left Pill)"
+            name: "role_badge"
             widget: "string"
+          - label: "Location Label (Left Pill)"
+            name: "location_label"
+            widget: "string"
+          - label: "Hero Tagline"
+            name: "tagline"
+            widget: "string"
+          - label: "Uniform Portrait Photo"
+            name: "portrait"
+            widget: "image"
+            hint: "Transparent PNG/WebP cutout looks best in the hero."
+          - label: "Marine CV (PDF File)"
+            name: "cv_url"
+            widget: "file"
+            hint: "Upload a new CV PDF anytime — the Download Marine CV button updates automatically."
           - label: "Email"
             name: "email"
             widget: "string"
-          - label: "WhatsApp / Primary Phone"
-            name: "whatsapp"
+          - label: "Primary Phone"
+            name: "phone_primary"
+            widget: "string"
+          - label: "Secondary / WhatsApp Phone"
+            name: "phone_secondary"
             widget: "string"
           - label: "WhatsApp Link"
             name: "whatsapp_url"
-            widget: "string"
-          - label: "Marine Phone"
-            name: "marine_phone"
-            widget: "string"
-          - label: "Alternate Phone"
-            name: "alt_phone"
             widget: "string"
           - label: "LinkedIn URL"
             name: "linkedin_url"
@@ -42,93 +60,198 @@ collections:
           - label: "Facebook URL"
             name: "facebook_url"
             widget: "string"
-          - label: "GitHub URL"
-            name: "github_url"
+          - label: "Hero Key Metrics (Right Column)"
+            name: "metrics"
+            widget: "list"
+            summary: "{{fields.value}} — {{fields.label}}"
+            fields:
+              - { label: "Value", name: "value", widget: "string" }
+              - { label: "Label", name: "label", widget: "string" }
+          - label: "Sea Service Summary"
+            name: "summary"
+            widget: "text"
+          - label: "Sea Service Records (Vessels)"
+            name: "sea_services"
+            widget: "list"
+            summary: "{{fields.vessel}} ({{fields.duration}})"
+            hint: "Add new vessels here as you complete more sea service."
+            fields:
+              - { label: "Vessel Name", name: "vessel", widget: "string" }
+              - { label: "Main Engine", name: "engine", widget: "string" }
+              - { label: "Status Badge", name: "status", widget: "string" }
+              - { label: "Rank", name: "rank", widget: "string" }
+              - { label: "Department", name: "department", widget: "string" }
+              - { label: "Ship Manager", name: "manager", widget: "string" }
+              - { label: "Manager Subtitle", name: "manager_sub", widget: "string", required: false }
+              - { label: "Vessel Type & Flag", name: "type_flag", widget: "string" }
+              - { label: "GRT", name: "grt", widget: "string" }
+              - { label: "Duration Onboard", name: "duration", widget: "string" }
+              - { label: "Sign On – Discharge", name: "dates", widget: "string" }
+          - label: "Machinery & Workshop Skills"
+            name: "machinery"
+            widget: "list"
+            field: { label: "Skill", name: "skill", widget: "string" }
+          - label: "Languages"
+            name: "languages"
+            widget: "string"
+          - label: "Travel & Identity Documents"
+            name: "documents"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.name}} — {{fields.valid}}"
+            fields:
+              - { label: "Document Name", name: "name", widget: "string" }
+              - { label: "Issuer / Issue Date", name: "meta", widget: "string" }
+              - { label: "Validity Badge", name: "valid", widget: "string" }
+          - label: "Academic & Maritime Journey"
+            name: "timeline"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.date}} — {{fields.title}}"
+            fields:
+              - { label: "Period", name: "date", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+          - label: "Contact Section Heading"
+            name: "contact_heading"
+            widget: "string"
+          - label: "Contact Section Subtitle"
+            name: "contact_subtitle"
+            widget: "text"
+
+      - name: "marine_media"
+        label: "Videos, STCW & Gallery"
+        file: "data/marine-media.json"
+        format: "json"
+        fields:
+          - label: "Featured Videos (Upload Thumbnails Here)"
+            name: "videos"
+            widget: "list"
+            summary: "{{fields.title}} ({{fields.tag}})"
+            hint: "First video appears large on the left (e.g. Engine Cadet Pitch). Upload a custom thumbnail image for any video."
+            fields:
+              - { label: "Category Tag", name: "tag", widget: "string" }
+              - { label: "Video Title", name: "title", widget: "string" }
+              - { label: "Short Description", name: "description", widget: "text", required: false }
+              - { label: "Thumbnail / Poster Image", name: "thumbnail", widget: "image", hint: "Upload a 16:9 thumbnail image for this video." }
+              - { label: "Video File Path or URL", name: "video_url", widget: "string", hint: "Example: ./video/toshin-pitch.mp4" }
+          - label: "STCW Trainings & Courses"
+            name: "stcw"
+            widget: "list"
+            collapsed: true
+            summary: "[{{fields.code}}] {{fields.title}}"
+            fields:
+              - { label: "IMO Model / Code", name: "code", widget: "string" }
+              - { label: "Course Title", name: "title", widget: "string" }
+              - { label: "Validity / Issuer", name: "meta", widget: "string" }
+          - label: "Marine Certificates (Images)"
+            name: "certificates"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Certificate Title", name: "title", widget: "string" }
+              - { label: "Issuer / Details", name: "meta", widget: "string" }
+              - { label: "Certificate Image", name: "image", widget: "image" }
+          - label: "Academy Photo Gallery"
+            name: "gallery"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.caption}}"
+            fields:
+              - { label: "Caption", name: "caption", widget: "string" }
+              - { label: "Photo", name: "image", widget: "image" }
+
+  # =========================================================
+  # 2. DIGITAL MARKETING PORTFOLIO
+  # =========================================================
+  - name: "marketing_portfolio"
+    label: "Digital Marketing"
+    icon: "trending_up"
+    files:
+      - name: "marketing_profile"
+        label: "Profile, Experience & Reviews"
+        file: "data/marketing-profile.json"
+        format: "json"
+        fields:
+          - label: "Full Name"
+            name: "name"
+            widget: "string"
+          - label: "Status Eyebrow"
+            name: "eyebrow"
+            widget: "string"
+          - label: "Headline / Subtitle"
+            name: "subtitle"
+            widget: "string"
+          - label: "Intro Summary"
+            name: "lead"
+            widget: "text"
+          - label: "Portrait Photo"
+            name: "portrait"
+            widget: "image"
+          - label: "Digital Marketing CV (PDF)"
+            name: "cv_url"
+            widget: "file"
+          - label: "Email"
+            name: "email"
+            widget: "string"
+          - label: "WhatsApp / Primary Phone"
+            name: "phone_primary"
+            widget: "string"
+          - label: "Secondary Phone"
+            name: "phone_secondary"
+            widget: "string"
+          - label: "WhatsApp Link"
+            name: "whatsapp_url"
             widget: "string"
           - label: "Upwork URL"
             name: "upwork_url"
             widget: "string"
-
-          - label: "Marine Engineer Profile (index.html)"
-            name: "marine"
-            widget: "object"
+          - label: "LinkedIn URL"
+            name: "linkedin_url"
+            widget: "string"
+          - label: "GitHub URL"
+            name: "github_url"
+            widget: "string"
+          - label: "Facebook URL"
+            name: "facebook_url"
+            widget: "string"
+          - label: "Work History"
+            name: "experience"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.role}} — {{fields.org}}"
             fields:
-              - { label: "Role Badge", name: "role_badge", widget: "string" }
-              - { label: "Location Label", name: "location_label", widget: "string" }
-              - { label: "Hero Tagline", name: "tagline", widget: "string" }
-              - { label: "Portrait Image", name: "portrait", widget: "image" }
-              - { label: "CV File Path", name: "cv_url", widget: "string" }
-              - { label: "Sea Service Summary", name: "summary", widget: "text" }
-              - { label: "Languages", name: "languages", widget: "string" }
-              - label: "Hero Metrics"
-                name: "metrics"
+              - { label: "Role Title", name: "role", widget: "string" }
+              - { label: "Organization", name: "org", widget: "string" }
+              - { label: "Dates / Domain", name: "period", widget: "string" }
+              - label: "Key Achievements"
+                name: "bullets"
                 widget: "list"
-                fields:
-                  - { label: "Value", name: "value", widget: "string" }
-                  - { label: "Label", name: "label", widget: "string" }
-              - label: "Latest Sea Service Record"
-                name: "sea_service"
-                widget: "object"
-                fields:
-                  - { label: "Vessel Name", name: "vessel", widget: "string" }
-                  - { label: "Main Engine", name: "engine", widget: "string" }
-                  - { label: "Status Badge", name: "status", widget: "string" }
-                  - { label: "Rank", name: "rank", widget: "string" }
-                  - { label: "Department", name: "department", widget: "string" }
-                  - { label: "Ship Manager", name: "manager", widget: "string" }
-                  - { label: "Manager Subtitle", name: "manager_sub", widget: "string" }
-                  - { label: "Vessel Type & Flag", name: "type_flag", widget: "string" }
-                  - { label: "GRT", name: "grt", widget: "string" }
-                  - { label: "Duration", name: "duration", widget: "string" }
-                  - { label: "Sign On – Discharge", name: "dates", widget: "string" }
-              - label: "Machinery & Workshop Skills"
-                name: "machinery"
-                widget: "list"
-                field: { label: "Skill", name: "skill", widget: "string" }
-              - label: "Travel & Identity Documents"
-                name: "documents"
-                widget: "list"
-                fields:
-                  - { label: "Document Name", name: "name", widget: "string" }
-                  - { label: "Issuer / Issue Date", name: "meta", widget: "string" }
-                  - { label: "Validity Badge", name: "valid", widget: "string" }
-              - label: "Academic & Maritime Journey"
-                name: "timeline"
-                widget: "list"
-                fields:
-                  - { label: "Period", name: "date", widget: "string" }
-                  - { label: "Title", name: "title", widget: "string" }
-                  - { label: "Description", name: "description", widget: "text" }
-
-          - label: "Digital Marketer Profile (marketing.html)"
-            name: "marketing"
-            widget: "object"
+                field: { label: "Bullet", name: "bullet", widget: "string" }
+          - label: "Tools & Workflow"
+            name: "tools"
+            widget: "string"
+          - label: "Other Live Platforms"
+            name: "live_platforms"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.label}}"
             fields:
-              - { label: "Status Eyebrow", name: "eyebrow", widget: "string" }
-              - { label: "Subtitle", name: "subtitle", widget: "string" }
-              - { label: "Intro Summary", name: "lead", widget: "text" }
-              - { label: "Portrait Image", name: "portrait", widget: "image" }
-              - { label: "CV File Path", name: "cv_url", widget: "string" }
-              - { label: "Tools & AI Workflow", name: "tools", widget: "string" }
-              - label: "Work History"
-                name: "experience"
-                widget: "list"
-                fields:
-                  - { label: "Role Title", name: "role", widget: "string" }
-                  - { label: "Organization", name: "org", widget: "string" }
-                  - { label: "Dates / Domain", name: "period", widget: "string" }
-                  - label: "Highlights"
-                    name: "bullets"
-                    widget: "list"
-                    field: { label: "Bullet", name: "bullet", widget: "string" }
-              - label: "Other Live Platforms"
-                name: "live_platforms"
-                widget: "list"
-                fields:
-                  - { label: "Label", name: "label", widget: "string" }
-                  - { label: "URL", name: "url", widget: "string" }
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "URL", name: "url", widget: "string" }
+          - label: "Client Testimonials"
+            name: "testimonials"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.author}} — {{fields.role}}"
+            fields:
+              - { label: "Quote", name: "quote", widget: "text" }
+              - { label: "Client Name", name: "author", widget: "string" }
+              - { label: "Role / Company", name: "role", widget: "string" }
+              - { label: "Client Photo", name: "avatar", widget: "image" }
 
-      - name: "projects"
+      - name: "marketing_projects"
         label: "Portfolio Projects"
         file: "data/projects.json"
         format: "json"
@@ -137,10 +260,11 @@ collections:
             name: "items"
             widget: "list"
             summary: "{{fields.title}} ({{fields.tag}})"
+            hint: "Add, edit, reorder, or delete your Digital Marketing & Web projects."
             fields:
               - { label: "Title", name: "title", widget: "string" }
               - { label: "Tag (e.g. Web · SEO)", name: "tag", widget: "string" }
-              - label: "Category (for filter buttons)"
+              - label: "Category Filter"
                 name: "category"
                 widget: "select"
                 multiple: true
@@ -150,6 +274,20 @@ collections:
                   - { label: "SEO & Leads", value: "seo" }
               - { label: "Description", name: "description", widget: "text" }
               - { label: "Project Image", name: "image", widget: "image" }
-              - { label: "Live Link (URL or PDF path)", name: "live_link", widget: "string", required: false }
+              - { label: "Live Link (URL or PDF)", name: "live_link", widget: "string", required: false }
               - { label: "GitHub Link", name: "github_link", widget: "string", required: false }
               - { label: "Link Label (optional)", name: "link_label", widget: "string", required: false }
+
+      - name: "marketing_certs"
+        label: "IT & Marketing Certifications"
+        file: "data/marketing-certs.json"
+        format: "json"
+        fields:
+          - label: "Certifications"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Certificate Title", name: "title", widget: "string" }
+              - { label: "Issuer & Date", name: "meta", widget: "string" }
+              - { label: "Certificate Image", name: "image", widget: "image" }
